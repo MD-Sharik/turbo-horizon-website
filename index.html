@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turbo Horizon: race cars, superbikes and auto rickshaws</title>
+<meta name="description" content="A 3D arcade racing game with cars, superbikes and auto rickshaws on six circuits, from the Taj Mahal to the Eiffel Tower.">
+<meta name="theme-color" content="#ffd400">
+<link rel="canonical" href="https://md-sharik.github.io/turbo-horizon-website/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Turbo Horizon: race cars, superbikes and auto rickshaws">
+<meta property="og:description" content="A 3D arcade racing game with cars, superbikes and auto rickshaws on six circuits, from the Taj Mahal to the Eiffel Tower.">
+<meta property="og:url" content="https://md-sharik.github.io/turbo-horizon-website/">
+<meta property="og:image" content="https://md-sharik.github.io/turbo-horizon-website/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/kanit-latin-900-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#tracks">Skip to the tracks</a>
+<div class="hero">
+  <div class="bar"><span></span><nav aria-label="Main"><a href="#tracks">Tracks</a><a href="#garage">Garage</a><a href="#how">How to play</a></nav></div>
+  <h1>Turbo Horizon</h1>
+  <div class="panels" aria-label="Three ways to race">
+    <button type="button" class="panel" aria-pressed="false" data-video="video/car.mp4"><span class="in"><img src="img/art-car.webp" alt="" width="1080" height="1920"><span class="cap"><b>Cars</b><small>Drift all of them. Up to 281 km/h before nitro.</small></span></span></button>
+    <button type="button" class="panel" aria-pressed="false" data-video="video/bike.mp4"><span class="in"><img src="img/art-bike.webp" alt="" width="1080" height="1920"><span class="cap"><b>Superbikes</b><small>Lean into corners at over 200 km/h.</small></span></span></button>
+    <button type="button" class="panel" aria-pressed="false" data-video="video/tuktuk.mp4"><span class="in"><img src="img/art-tuktuk.webp" alt="" width="1080" height="1920"><span class="cap"><b>Auto rickshaws</b><small>Tuk-tuk chaos on three wheels.</small></span></span></button>
+  </div>
+  <div class="lead"><p>An arcade racer where a rickshaw grid gets the same nitro, the same circuits and the same respect as the supercars.</p><a class="btn" href="#footage">Watch the gameplay</a></div>
+</div>
+<main>
+<section id="tracks">
+  <div class="head"><h2>Six circuits, three wonders of the world</h2><p>Three circuits run through coast, forest and desert. The other three race past the Taj Mahal, the Eiffel Tower and a Mayan pyramid. Pick one to see its layout.</p></div>
+  <div class="stage" aria-live="polite">
+    <div class="art"><img id="tArt" src="img/track-coast.webp" alt="Artwork for Sunset Coast" width="1600" height="900" loading="lazy"></div>
+    <div class="info"><h3 id="tName">Sunset Coast</h3><p id="tDesc">Fast sweepers along a golden coastline.</p>
+      <svg viewBox="0 0 120 120" role="img" aria-label="Circuit layout"><path class="r0" id="tP0" d="M106.3 70.0L107.1 66.6L107.6 63.1L107.8 59.6L107.9 56.1L107.8 52.6L107.6 49.1L107.3 45.6L106.9 42.1L106.4 38.6L105.9 35.1L105.4 31.6L104.7 28.2L103.8 24.8L102.6 21.5L100.7 18.5L98.3 16.0L95.4 14.1L92.2 12.5L88.9 11.3L85.5 10.4L82.0 10.0L78.5 10.1L75.0 10.6L71.6 11.4L68.3 12.6L65.2 14.1L62.3 16.1L60.1 18.8L58.7 22.1L57.6 25.4L56.4 28.7L54.6 31.7L52.1 34.1L49.3 36.3L46.3 38.1L43.1 39.4L39.6 40.0L36.2 39.2L33.1 37.7L30.0 36.0L26.8 34.5L23.4 33.8L20.2 35.2L17.8 37.7L15.8 40.6L14.2 43.7L13.0 47.0L12.3 50.5L12.1 54.0L12.4 57.5L13.0 60.9L13.9 64.3L15.0 67.7L16.5 70.9L18.3 73.9L20.8 76.3L23.8 78.1L27.0 79.6L30.2 81.0L33.1 82.9L35.6 85.4L37.4 88.4L39.0 91.6L40.4 94.8L41.9 98.0L43.6 101.0L45.9 103.6L48.8 105.6L52.0 107.2L55.2 108.5L58.6 109.3L62.1 109.9L65.6 110.0L69.1 109.6L72.5 108.7L75.7 107.3L78.9 105.7L81.8 103.8L84.6 101.7L87.1 99.2L89.1 96.4L91.0 93.4L92.8 90.4L94.7 87.4L96.9 84.6L99.1 81.9L101.3 79.2L103.3 76.3L105.0 73.3Z"/><path class="r1" id="tP1" d="M106.3 70.0L107.1 66.6L107.6 63.1L107.8 59.6L107.9 56.1L107.8 52.6L107.6 49.1L107.3 45.6L106.9 42.1L106.4 38.6L105.9 35.1L105.4 31.6L104.7 28.2L103.8 24.8L102.6 21.5L100.7 18.5L98.3 16.0L95.4 14.1L92.2 12.5L88.9 11.3L85.5 10.4L82.0 10.0L78.5 10.1L75.0 10.6L71.6 11.4L68.3 12.6L65.2 14.1L62.3 16.1L60.1 18.8L58.7 22.1L57.6 25.4L56.4 28.7L54.6 31.7L52.1 34.1L49.3 36.3L46.3 38.1L43.1 39.4L39.6 40.0L36.2 39.2L33.1 37.7L30.0 36.0L26.8 34.5L23.4 33.8L20.2 35.2L17.8 37.7L15.8 40.6L14.2 43.7L13.0 47.0L12.3 50.5L12.1 54.0L12.4 57.5L13.0 60.9L13.9 64.3L15.0 67.7L16.5 70.9L18.3 73.9L20.8 76.3L23.8 78.1L27.0 79.6L30.2 81.0L33.1 82.9L35.6 85.4L37.4 88.4L39.0 91.6L40.4 94.8L41.9 98.0L43.6 101.0L45.9 103.6L48.8 105.6L52.0 107.2L55.2 108.5L58.6 109.3L62.1 109.9L65.6 110.0L69.1 109.6L72.5 108.7L75.7 107.3L78.9 105.7L81.8 103.8L84.6 101.7L87.1 99.2L89.1 96.4L91.0 93.4L92.8 90.4L94.7 87.4L96.9 84.6L99.1 81.9L101.3 79.2L103.3 76.3L105.0 73.3Z"/><circle id="tDot" r="4.4" cx="-20" cy="-20"/></svg>
+      <dl><div><dt>Lap length</dt><dd id="tLen">2.7 km</dd></div><div><dt>Road width</dt><dd id="tWide">20 m</dd></div></dl></div>
+  </div>
+  <div class="picks" aria-label="Choose a track">
+    <button type="button" aria-pressed="true" data-id="coast" data-name="Sunset Coast" data-desc="Fast sweepers along a golden coastline." data-len="2689" data-wide="20" data-path="M106.3 70.0L107.1 66.6L107.6 63.1L107.8 59.6L107.9 56.1L107.8 52.6L107.6 49.1L107.3 45.6L106.9 42.1L106.4 38.6L105.9 35.1L105.4 31.6L104.7 28.2L103.8 24.8L102.6 21.5L100.7 18.5L98.3 16.0L95.4 14.1L92.2 12.5L88.9 11.3L85.5 10.4L82.0 10.0L78.5 10.1L75.0 10.6L71.6 11.4L68.3 12.6L65.2 14.1L62.3 16.1L60.1 18.8L58.7 22.1L57.6 25.4L56.4 28.7L54.6 31.7L52.1 34.1L49.3 36.3L46.3 38.1L43.1 39.4L39.6 40.0L36.2 39.2L33.1 37.7L30.0 36.0L26.8 34.5L23.4 33.8L20.2 35.2L17.8 37.7L15.8 40.6L14.2 43.7L13.0 47.0L12.3 50.5L12.1 54.0L12.4 57.5L13.0 60.9L13.9 64.3L15.0 67.7L16.5 70.9L18.3 73.9L20.8 76.3L23.8 78.1L27.0 79.6L30.2 81.0L33.1 82.9L35.6 85.4L37.4 88.4L39.0 91.6L40.4 94.8L41.9 98.0L43.6 101.0L45.9 103.6L48.8 105.6L52.0 107.2L55.2 108.5L58.6 109.3L62.1 109.9L65.6 110.0L69.1 109.6L72.5 108.7L75.7 107.3L78.9 105.7L81.8 103.8L84.6 101.7L87.1 99.2L89.1 96.4L91.0 93.4L92.8 90.4L94.7 87.4L96.9 84.6L99.1 81.9L101.3 79.2L103.3 76.3L105.0 73.3Z"><img src="img/track-coast-s.webp" alt="" width="400" height="225" loading="lazy"><span>Sunset Coast</span></button>
+    <button type="button" aria-pressed="false" data-id="pine" data-name="Pine Valley" data-desc="A technical forest circuit with tight hairpins." data-len="2569" data-wide="18" data-path="M103.0 62.9L103.1 58.9L103.4 55.0L103.6 51.0L103.9 47.1L104.0 43.1L104.1 39.2L103.9 35.2L103.4 31.3L102.3 27.5L101.0 23.8L99.4 20.2L97.2 16.9L94.5 14.1L91.1 12.1L87.3 10.9L83.4 10.1L79.5 10.0L75.6 10.7L72.5 13.0L70.2 16.2L68.6 19.8L67.8 23.7L68.5 27.5L70.8 30.7L73.5 33.5L76.0 36.6L77.2 40.3L77.0 44.2L76.0 48.0L74.2 51.5L71.3 54.2L67.7 55.8L63.9 56.7L59.9 57.0L56.0 56.6L52.4 55.0L50.1 51.9L48.4 48.3L46.9 44.6L45.2 41.1L43.0 37.9L39.6 35.8L35.9 34.4L32.1 33.6L28.1 33.3L24.3 34.0L21.1 36.4L19.1 39.7L17.6 43.4L16.6 47.2L16.0 51.1L15.9 55.1L16.5 59.0L17.8 62.7L19.4 66.3L21.4 69.7L23.8 72.9L26.4 75.8L29.6 78.2L33.3 79.5L37.1 80.3L41.0 80.9L44.9 81.8L48.4 83.6L50.7 86.7L51.9 90.5L52.6 94.4L53.5 98.2L55.1 101.8L58.0 104.5L61.3 106.5L65.0 108.1L68.7 109.3L72.6 110.0L76.6 110.0L80.4 109.0L83.8 107.1L87.0 104.7L89.9 102.1L92.6 99.2L95.3 96.3L97.6 93.1L99.7 89.7L101.5 86.2L102.8 82.5L103.6 78.6L103.7 74.7L103.5 70.7L103.2 66.8Z"><img src="img/track-pine-s.webp" alt="" width="400" height="225" loading="lazy"><span>Pine Valley</span></button>
+    <button type="button" aria-pressed="false" data-id="dune" data-name="Dune Run" data-desc="A wide open desert speedway. Flat out." data-len="3297" data-wide="22" data-path="M107.8 81.2L108.6 77.8L109.2 74.3L109.6 70.8L109.9 67.3L110.0 63.8L110.0 60.3L109.9 56.8L109.7 53.3L109.4 49.8L108.9 46.3L108.3 42.9L107.5 39.4L106.5 36.1L105.3 32.8L103.8 29.6L102.0 26.6L99.7 24.0L96.9 21.8L93.8 20.2L90.5 19.0L87.1 18.2L83.6 17.7L80.1 17.4L76.6 17.5L73.1 17.9L69.7 18.7L66.4 19.8L63.1 21.1L60.0 22.8L57.1 24.7L54.4 27.0L52.3 29.8L51.0 33.0L50.1 36.4L49.3 39.8L48.4 43.2L47.1 46.5L45.2 49.4L42.8 51.9L40.1 54.2L37.2 56.2L34.0 57.7L30.6 58.4L27.2 57.6L24.1 55.9L21.0 54.2L17.7 53.2L14.7 54.9L12.9 57.9L11.6 61.2L10.7 64.6L10.1 68.0L10.0 71.5L10.5 75.0L11.5 78.4L12.8 81.6L14.5 84.7L16.5 87.6L18.8 90.2L21.7 92.2L24.9 93.7L28.2 94.8L31.6 95.5L35.1 95.9L38.6 96.1L42.1 95.9L45.5 95.0L48.5 93.2L51.3 91.1L54.2 89.1L57.4 87.8L60.9 88.3L63.7 90.3L66.1 92.9L68.5 95.5L71.0 98.0L73.8 100.1L77.0 101.3L80.5 102.1L83.9 102.5L87.4 102.6L90.9 102.1L94.2 101.0L97.2 99.1L99.7 96.6L101.8 93.9L103.7 90.9L105.3 87.8L106.6 84.5Z"><img src="img/track-dune-s.webp" alt="" width="400" height="225" loading="lazy"><span>Dune Run</span></button>
+    <button type="button" aria-pressed="false" data-id="agra" data-name="Agra Sunrise" data-desc="Past the Taj Mahal at dawn. Long straights, fast kinks." data-len="2247" data-wide="20" data-path="M90.2 78.8L90.8 75.8L91.3 72.8L91.7 69.7L92.0 66.7L92.1 63.6L92.2 60.6L92.3 57.5L92.2 54.5L92.1 51.4L91.8 48.4L91.5 45.3L91.1 42.3L90.6 39.3L90.0 36.3L89.2 33.3L88.3 30.4L87.2 27.5L86.0 24.7L84.6 22.1L82.8 19.5L80.8 17.3L78.4 15.3L75.8 13.8L73.0 12.5L70.1 11.6L67.1 10.8L64.1 10.3L61.1 10.0L58.0 10.0L55.0 10.3L52.0 11.0L49.1 12.0L46.3 13.2L43.6 14.6L41.0 16.3L38.6 18.1L36.3 20.2L34.4 22.5L32.7 25.0L31.2 27.7L30.0 30.5L28.9 33.4L28.2 36.4L27.8 39.4L27.8 42.4L28.7 45.4L30.2 48.0L31.8 50.6L33.5 53.2L35.0 55.9L35.9 58.7L35.8 61.8L34.8 64.6L33.3 67.3L31.6 69.8L29.9 72.4L28.6 75.2L27.8 78.1L27.7 81.2L28.1 84.2L28.7 87.2L29.5 90.1L30.6 93.0L31.9 95.8L33.4 98.4L35.3 100.8L37.5 103.0L40.0 104.7L42.6 106.2L45.4 107.4L48.3 108.4L51.3 109.2L54.3 109.7L57.3 110.0L60.4 109.9L63.4 109.4L66.3 108.5L69.2 107.4L71.9 105.9L74.4 104.3L76.8 102.4L79.1 100.3L81.1 98.0L82.9 95.5L84.5 92.9L85.9 90.2L87.2 87.5L88.3 84.6L89.3 81.7Z"><img src="img/track-agra-s.webp" alt="" width="400" height="225" loading="lazy"><span>Agra Sunrise</span></button>
+    <button type="button" aria-pressed="false" data-id="paris" data-name="Paris Boulevard" data-desc="A city circuit at sunset, under the Eiffel Tower." data-len="2096" data-wide="18" data-path="M93.2 70.6L93.6 67.5L93.8 64.3L94.1 61.2L94.2 58.1L94.4 54.9L94.5 51.8L94.5 48.7L94.5 45.5L94.5 42.4L94.3 39.2L94.1 36.1L93.8 33.0L93.3 29.9L92.7 26.8L92.0 23.8L91.1 20.7L89.9 17.8L88.2 15.2L86.0 13.0L83.2 11.6L80.2 10.7L77.1 10.2L73.9 10.0L70.8 10.2L67.8 11.1L65.4 13.0L63.5 15.6L62.0 18.3L60.4 21.0L58.4 23.5L55.7 25.0L52.6 24.9L49.6 24.0L46.6 23.0L43.6 22.2L40.5 22.4L37.6 23.8L35.0 25.5L32.6 27.6L30.5 29.9L28.7 32.4L27.1 35.1L26.2 38.1L25.6 41.2L25.5 44.3L25.6 47.5L25.9 50.6L26.4 53.7L27.2 56.8L28.2 59.7L29.7 62.5L31.8 64.8L34.4 66.6L37.0 68.2L39.7 69.9L42.3 71.7L44.4 74.0L45.5 76.9L45.3 80.0L44.6 83.1L43.7 86.1L42.9 89.1L42.3 92.2L42.6 95.3L43.9 98.1L45.8 100.7L47.9 103.0L50.3 105.1L52.8 106.9L55.6 108.4L58.5 109.5L61.6 110.0L64.8 110.0L67.9 109.6L70.9 108.9L73.9 107.9L76.8 106.6L79.5 105.0L81.7 102.8L83.6 100.3L85.1 97.5L86.4 94.7L87.5 91.8L88.7 88.8L89.8 85.9L90.8 82.9L91.6 79.9L92.2 76.8L92.8 73.7Z"><img src="img/track-paris-s.webp" alt="" width="400" height="225" loading="lazy"><span>Paris Boulevard</span></button>
+    <button type="button" aria-pressed="false" data-id="jungle" data-name="Jungle Temple" data-desc="Through the rainforest to the great pyramid. Twisty and wild." data-len="2235" data-wide="18" data-path="M99.2 67.6L99.5 64.2L99.8 60.8L100.1 57.4L100.4 53.9L100.5 50.5L100.6 47.1L100.6 43.7L100.5 40.2L100.1 36.8L99.5 33.4L98.5 30.2L97.3 26.9L95.9 23.8L94.2 20.8L92.2 18.0L89.9 15.5L87.2 13.4L84.1 12.0L80.8 10.9L77.5 10.3L74.0 10.0L70.6 10.1L67.3 10.9L64.2 12.4L61.6 14.7L59.4 17.2L57.5 20.1L55.9 23.1L54.8 26.4L54.8 29.8L56.2 32.9L58.0 35.7L59.9 38.6L61.4 41.7L61.4 45.1L59.9 48.1L57.8 50.9L55.4 53.3L52.8 55.5L49.9 57.3L46.6 58.4L43.2 57.9L40.1 56.6L37.0 55.2L33.8 53.8L30.5 53.1L27.4 54.4L25.0 56.9L23.2 59.8L21.8 62.9L20.6 66.2L19.8 69.5L19.4 72.9L19.5 76.3L20.2 79.7L21.4 82.9L22.9 86.0L24.7 88.9L26.7 91.7L29.1 94.2L31.8 96.3L34.9 97.6L38.3 98.4L41.7 98.8L45.1 99.0L48.5 99.2L51.9 99.5L55.3 100.1L58.6 101.1L61.7 102.6L64.6 104.4L67.5 106.2L70.4 108.0L73.6 109.4L76.9 110.0L80.2 109.2L83.2 107.5L85.8 105.3L88.2 102.8L90.3 100.1L92.3 97.3L94.0 94.3L95.5 91.2L96.6 88.0L97.4 84.7L97.9 81.3L98.3 77.9L98.6 74.5L98.9 71.0Z"><img src="img/track-jungle-s.webp" alt="" width="400" height="225" loading="lazy"><span>Jungle Temple</span></button>
+  </div>
+</section>
+<section class="footage" id="footage">
+  <div class="head"><h2>Straight from the game</h2><p>Twenty seconds of menus and racing, recorded in the game itself. The video has no sound.</p></div>
+  <video controls muted playsinline preload="none" poster="img/poster.webp" width="1920" height="1080" aria-label="Turbo Horizon gameplay video"><source src="video/gameplay.mp4" type="video/mp4"></video>
+</section>
+<section id="garage">
+  <div class="head"><h2>Eight machines in the garage</h2><p>You start with one of each kind. Podium finishes and challenges earn the coins for the rest, and most can be repainted. Speeds are before nitro.</p></div>
+  <div class="cls cars"><h3>Cars</h3><div class="row">
+      <div class="v"><img src="img/vela.webp" alt="Red wedge-shaped coupe" width="948" height="429" loading="lazy"><h4>Vela GT</h4><p>Balanced and easy to drive. Forgiving in corners.</p><p class="sp">223 km/h · yours from the start</p></div>
+      <div class="v"><img src="img/rook.webp" alt="Yellow muscle car" width="948" height="369" loading="lazy"><h4>Rook RX</h4><p>A huge engine in a heavy body. Loves to slide.</p><p class="sp">238 km/h · buy with coins</p></div>
+      <div class="v"><img src="img/zephyr.webp" alt="Turquoise rally hatchback" width="948" height="530" loading="lazy"><h4>Zephyr S</h4><p>Light, with razor-sharp steering and very high grip.</p><p class="sp">241 km/h · buy with coins</p></div>
+      <div class="v"><img src="img/nova.webp" alt="Black and white pursuit car" width="948" height="453" loading="lazy"><h4>Nova R</h4><p>Brutal speed and huge downforce. For experts.</p><p class="sp">266 km/h · buy with coins</p></div>
+      <div class="v"><img src="img/legend.webp" alt="Gold race-modified saloon" width="948" height="422" loading="lazy"><h4>Kiri Legend</h4><p>The fastest car in the game, and the hardest to get.</p><p class="sp">281 km/h · found only in crates</p></div>
+  </div></div>
+  <div class="pair">
+    <div class="cls bikes"><h3>Superbikes</h3><div class="row">
+      <div class="v"><img src="img/neon.webp" alt="Neon yellow superbike with a rider in red" width="699" height="648" loading="lazy"><h4>Neon R</h4><p>Light and flickable. Quick off the line.</p><p class="sp">216 km/h · yours from the start</p></div>
+      <div class="v"><img src="img/storm.webp" alt="Blue and silver superbike with a rider in red" width="701" height="648" loading="lazy"><h4>Storm Concept</h4><p>Higher top speed and a sharper turn-in.</p><p class="sp">227 km/h · buy with coins</p></div>
+    </div></div>
+    <div class="cls tuks"><h3>Auto rickshaw</h3><div class="row">
+      <div class="v"><img src="img/tuktuk.webp" alt="Green and yellow auto rickshaw with its driver" width="830" height="648" loading="lazy"><h4>Auto Rickshaw</h4><p>Three wheels, one stubborn driver and a very big nitro tank.</p><p class="sp">144 km/h · yours from the start</p></div>
+    </div></div>
+  </div>
+</section>
+<section class="how" id="how">
+  <div class="crate"><img src="img/art-crate.webp" alt="A crate bursting open with coins and a golden key" width="1080" height="1920" loading="lazy"></div>
+  <div>
+    <h2>Drift, draft, boost</h2>
+    <p>Six racers start every race, and you start at the back. Slide through corners or tuck in behind a rival to refill your nitro, grab the lightning bolts on the road, then spend it all on the straight.</p>
+    <h3>Coins, challenges and crates</h3>
+    <p>Finish higher to earn more coins. Three new challenges arrive every day, and one crate a day is free. Crates hold coins, keys and rare finds, including the Kiri Legend. Coins can't be bought with real money.</p>
+    <h3>Controls</h3>
+    <div class="scroll"><table>
+      <thead><tr><th scope="col">Action</th><th scope="col">Keyboard</th><th scope="col">Gamepad</th></tr></thead>
+      <tbody>
+      <tr><th scope="row">Accelerate</th><td>W or ↑</td><td>Right trigger</td></tr>
+      <tr><th scope="row">Brake, reverse</th><td>S or ↓</td><td>Left trigger</td></tr>
+      <tr><th scope="row">Steer</th><td>A, D or ← →</td><td>Left stick</td></tr>
+      <tr><th scope="row">Drift</th><td>Space</td><td>X or □</td></tr>
+      <tr><th scope="row">Nitro</th><td>Shift or N</td><td>B or ○</td></tr>
+      </tbody></table></div>
+    <p style="margin-top:14px">On a phone, hold it sideways and tilt to steer. The pedals are on the right and nitro is on the left.</p>
+  </div>
+</section>
+<section class="out"><h2>On its way to browsers and Android</h2><div><p>Turbo Horizon isn't out yet. It is being prepared for browser game sites, where it will run without a download, and an Android version is in development.</p><p>Links will appear here when you can play it.</p></div></section>
+</main>
+<footer>
+  <p>Turbo Horizon is an original game by MD-Sharik. It is not connected to any vehicle maker, racing series or landmark shown in it.</p>
+  <nav aria-label="Site information"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="credits.html">Credits</a><a href="https://github.com/MD-Sharik/turbo-horizon-website/issues">Contact</a></nav>
+</footer>
+<script src="site.js" defer></script>
+</body>
+</html>

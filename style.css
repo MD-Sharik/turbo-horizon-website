@@ -64,8 +64,8 @@ section { padding: clamp(56px, 8vw, 120px) var(--gutter); }
 
 /* tracks */
 .stage { display: grid; grid-template-columns: minmax(0, 2.1fr) minmax(270px, 1fr); border: var(--line) solid var(--ink); }
-.stage .art { position: relative; background: var(--ink); aspect-ratio: 16/9; border-right: var(--line) solid var(--ink); }
-.stage .art img { width: 100%; height: 100%; object-fit: cover; }
+.stage .art { position: relative; background: var(--ink); min-height: 440px; border-right: var(--line) solid var(--ink); }
+.stage .art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .info { display: flex; flex-direction: column; padding: clamp(18px, 2.2vw, 32px); }
 .info h3 { font-size: clamp(1.9rem, 3.1vw, 3rem); }
 .info p { margin-top: 10px; }
@@ -129,7 +129,7 @@ footer p { max-width: 44em; font-size: 1rem; } footer :focus-visible { outline-c
 
 @media (max-width: 900px) {
   .head, .stage, .how, .out, .pair { grid-template-columns: minmax(0, 1fr); }
-  .stage .art { border-right: 0; border-bottom: var(--line) solid var(--ink); }
+  .stage .art { min-height: 0; aspect-ratio: 16/9; border-right: 0; border-bottom: var(--line) solid var(--ink); }
   .picks { grid-template-columns: repeat(3, 1fr); }
   .cars .row { grid-template-columns: 1fr 1fr; } .cars .row > *, .cars .row > :nth-child(n+4) { grid-column: auto; }
   .crate { min-height: 340px; }
